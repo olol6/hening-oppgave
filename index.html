@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="default">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Olai Lokass – Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Startup Animation Overlay -->
+    <div id="startup-screen">
+        <div class="logo-drop">SYSTEM<br>BOOT</div>
+    </div>
+
+    <!-- ===================== DESKTOP: 3DS Layout ===================== -->
+    <div class="console-wrapper desktop-only">
+        <div class="console-shell">
+            
+            <!-- TOP HALF -->
+            <div class="console-top">
+                <div class="speakers left-speakers">
+                    <div class="hole"></div><div class="hole"></div><div class="hole"></div>
+                </div>
+                
+                <div class="screen top-screen">
+                    <div class="status-bar">
+                        <div class="status-left"><i class="fa-solid fa-wifi"></i> Internet</div>
+                        <div class="status-center">
+                            <span class="coins"><i class="fa-solid fa-gamepad"></i></span>
+                            <span class="clock" id="clock">12:00</span>
+                        </div>
+                        <div class="status-right"><i class="fa-solid fa-battery-full"></i></div>
+                    </div>
+                    
+                    <div class="top-content" id="top-content">
+                        <!-- Content goes here via JS -->
+                    </div>
+                </div>
+
+                <div class="speakers right-speakers">
+                    <div class="hole"></div><div class="hole"></div><div class="hole"></div>
+                    <div class="camera"></div>
+                </div>
+            </div>
+
+            <div class="hinge">
+                <div class="hinge-line"></div>
+                <div class="hinge-line"></div>
+            </div>
+
+            <!-- BOTTOM HALF -->
+            <div class="console-bottom">
+                
+                <!-- Left Controls -->
+                <div class="controls-left">
+                    <div class="circle-pad">
+                        <div class="cp-inner"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="d-btn up"></div>
+                        <div class="d-btn right" id="d-right"></div>
+                        <div class="d-btn down"></div>
+                        <div class="d-btn left" id="d-left"></div>
+                        <div class="d-center"></div>
+                    </div>
+                </div>
+
+                <!-- Touch Screen -->
+                <div class="screen bottom-screen">
+                    
+                    <div class="home-menu-header">
+                        <div class="sys-icons">
+                            <div class="sys-btn" id="btn-theme" title="Theme Settings"><i class="fa-solid fa-palette"></i></div>
+                            <div class="sys-btn" id="btn-projects" title="Projects"><i class="fa-solid fa-folder-open"></i></div>
+                            <div class="sys-btn" id="btn-about" title="About"><i class="fa-solid fa-user"></i></div>
+                            <div class="sys-btn" id="btn-contact" title="Contact"><i class="fa-solid fa-envelope"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="app-grid-container">
+                        <div class="app-grid" id="app-grid">
+                            
+                            <div class="cursor" id="cursor">
+                                <div class="c-corner c-tl"></div><div class="c-corner c-tr"></div>
+                                <div class="c-corner c-bl"></div><div class="c-corner c-br"></div>
+                                <div class="c-inner"></div>
+                            </div>
+
+                            <!-- Apps -->
+                            <div class="app-item" data-id="about">
+                                <div class="app-icon"><i class="fa-solid fa-user"></i></div>
+                                <div class="app-label">About Me</div>
+                            </div>
+                            <div class="app-item" data-id="projects">
+                                <div class="app-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                                <div class="app-label">Projects</div>
+                            </div>
+                            <div class="app-item" data-id="skills">
+                                <div class="app-icon"><i class="fa-solid fa-wrench"></i></div>
+                                <div class="app-label">Skills</div>
+                            </div>
+                            <div class="app-item" data-id="experience">
+                                <div class="app-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                                <div class="app-label">Experience</div>
+                            </div>
+                            <div class="app-item" data-id="contact">
+                                <div class="app-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="app-label">Contact</div>
+                            </div>
+                            <div class="app-item" data-id="gallery">
+                                <div class="app-icon"><i class="fa-solid fa-images"></i></div>
+                                <div class="app-label">Gallery</div>
+                            </div>
+                            <div class="app-item" data-id="settings">
+                                <div class="app-icon"><i class="fa-solid fa-gear"></i></div>
+                                <div class="app-label">Settings</div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="home-menu-footer" id="app-title">
+                        Welcome to my Portfolio!
+                    </div>
+                </div>
+
+                <!-- Right Controls -->
+                <div class="controls-right">
+                    <div class="action-buttons">
+                        <div class="btn-action a" id="btn-a">A</div>
+                        <div class="btn-action b" id="btn-b">B</div>
+                        <div class="btn-action x">X</div>
+                        <div class="btn-action y">Y</div>
+                    </div>
+                    <div class="start-select">
+                        <div class="ss-btn">START</div>
+                        <div class="ss-btn">SELECT</div>
+                    </div>
+                </div>
+
+                <div class="home-button-wrapper">
+                    <div class="home-button" id="home-button">HOME</div>
+                </div>
+
+                <div class="power-button">
+                    <div class="pwr-btn"></div>
+                    <span>POWER</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===================== MOBILE: Game Boy Layout ===================== -->
+    <div class="gb-wrapper mobile-only">
+        <div class="gb-shell">
+
+            <!-- Speaker holes top-left -->
+            <div class="gb-top-bar">
+                <div class="gb-speaker-holes">
+                    <div class="gb-hole"></div>
+                    <div class="gb-hole"></div>
+                    <div class="gb-hole"></div>
+                    <div class="gb-hole"></div>
+                    <div class="gb-hole"></div>
+                </div>
+                <div class="gb-power-led"></div>
+            </div>
+
+            <!-- The One Screen -->
+            <div class="gb-screen-bezel">
+                <div class="gb-screen" id="gb-screen">
+
+                    <!-- VIEW 1: Home Menu -->
+                    <div class="gb-view" id="gb-home-view">
+                        <div class="gb-screen-header">
+                            <span id="gb-clock">12:00</span>
+                            <span>Olai's Portfolio</span>
+                            <i class="fa-solid fa-battery-full"></i>
+                        </div>
+                        <div class="gb-app-list" id="gb-app-list">
+                            <div class="gb-app-item" data-id="about"><span class="gb-app-icon"><i class="fa-solid fa-user"></i></span><span class="gb-app-name">About Me</span></div>
+                            <div class="gb-app-item" data-id="skills"><span class="gb-app-icon"><i class="fa-solid fa-wrench"></i></span><span class="gb-app-name">Skills</span></div>
+                            <div class="gb-app-item" data-id="experience"><span class="gb-app-icon"><i class="fa-solid fa-graduation-cap"></i></span><span class="gb-app-name">Experience</span></div>
+                            <div class="gb-app-item" data-id="contact"><span class="gb-app-icon"><i class="fa-solid fa-envelope"></i></span><span class="gb-app-name">Contact</span></div>
+                            <div class="gb-app-item" data-id="gallery"><span class="gb-app-icon"><i class="fa-solid fa-images"></i></span><span class="gb-app-name">Gallery</span></div>
+                            <div class="gb-app-item" data-id="projects"><span class="gb-app-icon"><i class="fa-solid fa-diagram-project"></i></span><span class="gb-app-name">Projects</span></div>
+                            <div class="gb-app-item" data-id="settings"><span class="gb-app-icon"><i class="fa-solid fa-gear"></i></span><span class="gb-app-name">Settings</span></div>
+                        </div>
+                        <div class="gb-screen-footer">Tap app or press A to open</div>
+                    </div>
+
+                    <!-- VIEW 2: Content View -->
+                    <div class="gb-view hidden" id="gb-content-view">
+                        <div class="gb-content-area" id="gb-content-area">
+                            <!-- Content loaded here -->
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="gb-controls">
+                <!-- Left: D-pad -->
+                <div class="gb-dpad">
+                    <div class="gb-dpad-btn gb-up" id="gb-up">▲</div>
+                    <div class="gb-dpad-row">
+                        <div class="gb-dpad-btn gb-left" id="gb-left">◄</div>
+                        <div class="gb-dpad-center"></div>
+                        <div class="gb-dpad-btn gb-right" id="gb-right">►</div>
+                    </div>
+                    <div class="gb-dpad-btn gb-down" id="gb-down">▼</div>
+                </div>
+
+                <!-- Middle: Start/Select -->
+                <div class="gb-mid-btns">
+                    <div class="gb-ss-btn" id="gb-select">SELECT</div>
+                    <div class="gb-ss-btn" id="gb-start">START</div>
+                </div>
+
+                <!-- Right: A/B buttons -->
+                <div class="gb-ab-buttons">
+                    <div class="gb-action-btn gb-b" id="gb-btn-b">B</div>
+                    <div class="gb-action-btn gb-a" id="gb-btn-a">A</div>
+                </div>
+            </div>
+
+            <div class="gb-bottom-curve"></div>
+        </div>
+    </div>
+
+    <!-- Templates for content -->
+    <template id="tpl-about">
+        <div class="content-panel fade-in">
+            <h1>Hi, I'm Olai Lokass!</h1>
+            <h3>IT Student</h3>
+            <p>I went to Stokmarknes IT school for 2 years and I come from Svolvær.</p>
+            <p>I'm going to do my lærling år in Sortland NFK IKT.</p>
+        </div>
+    </template>
+    
+    <template id="tpl-projects">
+        <div class="content-panel fade-in scrollable">
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>🌐 Portfolio Website</h3>
+                <p>Built this retro-styled portfolio website from scratch using HTML, CSS and JavaScript. Features a 3DS design on desktop and a Game Boy design on mobile.</p>
+            </div>
+            <div class="project-card">
+                <h3>🖥️ Windows Server Setup</h3>
+                <p>Set up and configured a Windows Server environment including Active Directory, user management and network services.</p>
+            </div>
+            <div class="project-card">
+                <h3>🐧 Ubuntu Server Setup</h3>
+                <p>Installed and configured Ubuntu Server, including setting up services, managing users and securing the system.</p>
+            </div>
+            <div class="project-card">
+                <h3>🔌 Networking Setup</h3>
+                <p>Planned and configured local area networks, including IP addressing, subnetting and connecting multiple devices.</p>
+            </div>
+            <div class="project-card">
+                <h3>🗄️ Switch Installation</h3>
+                <p>Installed and configured a network switch inside a server closet, including cable management and port configuration.</p>
+            </div>
+        </div>
+    </template>
+
+    <template id="tpl-skills">
+        <div class="content-panel fade-in">
+            <h2>My Skills</h2>
+            <div class="skills-grid">
+                <span class="skill-badge">HTML</span>
+                <span class="skill-badge">CSS</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">Simple Java</span>
+                <span class="skill-badge">Python</span>
+                <span class="skill-badge">MySQL</span>
+                <span class="skill-badge">GitHub</span>
+                <span class="skill-badge">Excel</span>
+                <span class="skill-badge">Windows Server</span>
+                <span class="skill-badge">Ubuntu Server</span>
+                <span class="skill-badge">Networking</span>
+                <span class="skill-badge">Photography</span>
+            </div>
+        </div>
+    </template>
+
+    <template id="tpl-experience">
+        <div class="content-panel fade-in scrollable">
+            <h2>School & Experience</h2>
+            <ul class="timeline">
+                <li>
+                    <strong>IT Student</strong>
+                    <br><small>Stokmarknes IT School | 2 Years</small>
+                    <p style="margin-top:5px; font-size:12px;">Studied various IT subjects including networking, servers, and programming.</p>
+                </li>
+                <li>
+                    <strong>Lærling (Apprentice)</strong>
+                    <br><small>Sortland NFK IKT | Upcoming</small>
+                    <p style="margin-top:5px; font-size:12px;">Apprenticeship in IT operations and support.</p>
+                </li>
+            </ul>
+        </div>
+    </template>
+
+    <template id="tpl-contact">
+        <div class="content-panel fade-in">
+            <h2>Let's Connect!</h2>
+            <p>Feel free to reach out to me!</p>
+            <div class="contact-links">
+                <a href="#">📧 Olai Lokass</a>
+                <a href="#">🎮 glary</a>
+            </div>
+        </div>
+    </template>
+
+    <template id="tpl-gallery">
+        <div class="content-panel fade-in scrollable">
+            <h2>My Gallery</h2>
+            <p style="font-size:11px; color:#888; margin-bottom:10px;">Tap an image to open it</p>
+            <div class="photo-grid">
+                <div class="photo-card" data-src="media__1781592496268.jpg" data-caption="Portrait">
+                    <img src="media__1781592496268.jpg" alt="Portrait">
+                    <div class="photo-caption">Portrait</div>
+                </div>
+                <div class="photo-card" data-src="media__1781592620298.png" data-caption="Mushoku Tensei">
+                    <img src="media__1781592620298.png" alt="Mushoku Tensei">
+                    <div class="photo-caption">Mushoku Tensei</div>
+                </div>
+                <div class="photo-card" data-src="media__1781592626900.png" data-caption="Network Setup">
+                    <img src="media__1781592626900.png" alt="Network Setup">
+                    <div class="photo-caption">Network Setup</div>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <template id="tpl-settings">
+        <div class="content-panel fade-in">
+            <h2>System Settings</h2>
+            <p>Choose your console theme color:</p>
+            <div class="theme-picker">
+                <div class="theme-btn" data-theme="default" style="background: #f4f4f4;" title="Classic Pearl"></div>
+                <div class="theme-btn" data-theme="blue" style="background: #219ebc;" title="Aqua Blue"></div>
+                <div class="theme-btn" data-theme="dark" style="background: #1a1a1a;" title="Cosmo Black"></div>
+                <div class="theme-btn" data-theme="zelda" style="background: #d4af37;" title="Gold Edition"></div>
+                <div class="theme-btn" data-theme="pink" style="background: #ffb6c1;" title="Coral Pink"></div>
+            </div>
+            <p style="margin-top: 20px; font-size: 12px; color: #666;">Changes apply immediately.</p>
+        </div>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
